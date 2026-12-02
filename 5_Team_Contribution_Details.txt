@@ -1,0 +1,26 @@
+DEADLINE RESCUE - TEAM-MEMBER CONTRIBUTION DETAILS
+Course: Computational Thinking and Programming | Course Code: 2026CSAE100
+Milestone 2 - Final Project Evaluation | 30 November 2026
+
+1. Priyanka Phogat (S26CSEU0264)
+   Code:   menu(), show_tasks(), show_summary()
+   Report: Section 2 (Problem Statement), Section 10 (Conclusion and Future Improvements)
+
+2. Mehar Grewal (S26CSEU0287)
+   Code:   add_task(), update_task(), delete_task(), complete_task()
+   Report: Section 3 (Objectives), Section 4 (Main Features / Modules)
+
+3. Avni Jain (S26CSEU0269)
+   Code:   days_left(), calculate_priority(), sort_key(); test_deadline_rescue.py
+   Report: Section 5 (Algorithm / Flowchart), Section 8.1 (priority-rule testing)
+
+4. Priyani Kuranjekar (S26CSEU0268)
+   Code:   load_tasks(), save_tasks()
+   Report: Section 6 (Python Concepts Used), Section 8.3 (storage testing)
+
+5. Siddhi Kaushik (S26CSEU0283)
+   Code:   get_name(), get_deadline(), get_importance(), get_task_number(); integration of all modules
+   Report: Section 1 (Title and Team Details), Section 7 (Screenshots), Section 8.2 (validation testing),
+           Section 9 (Contributions); compiled final report and presentation slides
+
+All members tested the complete program and can explain the working of the overall project.
